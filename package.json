@@ -36,7 +36,7 @@
     "hex-rgb": "^5.0.0",
     "iron-session": "^6.2.1",
     "moment": "^2.29.4",
-    "next": "^12.3.2",
+    "next": "^16.2.0",
     "next-remove-imports": "^1.0.8",
     "noblox.js": "^4.13.1",
     "node-cache": "^5.1.2",
