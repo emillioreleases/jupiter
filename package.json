@@ -38,7 +38,7 @@
     "moment": "^2.29.4",
     "next": "^12.3.2",
     "next-remove-imports": "^1.0.8",
-    "noblox.js": "^4.13.1",
+    "noblox.js": "^9.0.0",
     "node-cache": "^5.1.2",
     "react": "18.2.0",
     "react-chartjs-2": "^5.0.1",
@@ -52,7 +52,7 @@
     "sass": "^1.56.1",
     "tailwind-merge": "^1.6.1",
     "ts-node": "^10.9.1",
-    "uuid": "^3.4.0"
+    "uuid": "^14.0.0"
   },
   "devDependencies": {
     "@types/node": "18.7.16",
